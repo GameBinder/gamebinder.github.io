@@ -1,4 +1,4 @@
-# GameBinder – Official Website
+# GameBinder
 
 Website: gamebinder.github.io
 
